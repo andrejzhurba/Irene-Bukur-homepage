@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Irene Bukur — українська авторська косметика для усвідомленого догляду.">
+  <title>IRENE BUKUR — краса у гармонії з природою</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">До основного вмісту</a>
+  <div class="announcement">Безкоштовна доставка від 1500 грн <button aria-label="Закрити повідомлення">×</button></div>
+  <header class="site-header">
+    <div class="header-inner container">
+      <button class="icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+      <a class="logo" href="#" aria-label="Irene Bukur, головна"><span>IRENE</span><span>BUKUR</span></a>
+      <nav class="desktop-nav" aria-label="Головна навігація">
+        <a href="#categories">Обличчя</a><a href="#categories">Волосся</a><a href="#categories">Тіло</a><a href="#bestsellers">Набори</a><a href="#manifesto">Про нас</a><a href="#journal">Блог</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" aria-label="Пошук"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></button>
+        <button class="icon-button account" aria-label="Особистий кабінет"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-4 3.1-6 7-6s6.3 2 7 6"/></svg></button>
+        <button class="icon-button cart" aria-label="Кошик, 0 товарів"><svg viewBox="0 0 24 24"><path d="M4 6h2l2 9h9l2-6H7"/><circle cx="10" cy="19" r="1"/><circle cx="17" cy="19" r="1"/></svg><b>0</b></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Мобільна навігація"><a href="#categories">Обличчя</a><a href="#categories">Волосся</a><a href="#categories">Тіло</a><a href="#bestsellers">Набори</a><a href="#manifesto">Про нас</a><a href="#journal">Блог</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-roledescription="carousel">
+      <div class="hero-slides">
+        <article class="hero-slide active">
+          <div class="hero-image hero-image-one" role="img" aria-label="Жінка з доглянутою шкірою"></div>
+          <div class="hero-copy"><p class="eyebrow">Авторська косметика</p><h1>Краса, що починається з любові до себе</h1><p>Формули, створені з повагою до природи та справжніх потреб вашої шкіри.</p><a class="button" href="#bestsellers">Обрати догляд</a></div>
+        </article>
+        <article class="hero-slide">
+          <div class="hero-image hero-image-two" role="img" aria-label="Натуральний догляд Irene Bukur"></div>
+          <div class="hero-copy"><p class="eyebrow">Новий ритуал</p><h2>Дозвольте шкірі сяяти щодня</h2><p>Делікатне очищення, відновлення й захист у кожному кроці.</p><a class="button" href="#care">Підібрати засоби</a></div>
+        </article>
+        <article class="hero-slide">
+          <div class="hero-image hero-image-three" role="img" aria-label="Колекція косметики Irene Bukur"></div>
+          <div class="hero-copy"><p class="eyebrow">Створено в Україні</p><h2>Сила природи у сучасних формулах</h2><p>Ефективні активи та продумані композиції без зайвого.</p><a class="button" href="#manifesto">Дізнатись більше</a></div>
+        </article>
+      </div>
+      <div class="hero-controls"><button data-hero-prev aria-label="Попередній слайд">←</button><div class="hero-dots"></div><button data-hero-next aria-label="Наступний слайд">→</button></div>
+    </section>
+
+    <section class="section categories container" id="categories">
+      <div class="section-heading"><p class="eyebrow">Ваш щоденний ритуал</p><h2>Обирайте турботу для себе</h2></div>
+      <div class="category-grid">
+        <a class="category-card category-face" href="#"><span>Для обличчя</span></a>
+        <a class="category-card category-hair" href="#"><span>Для волосся</span></a>
+        <a class="category-card category-body" href="#"><span>Для тіла</span></a>
+        <a class="category-card category-sets" href="#"><span>Набори</span></a>
+      </div>
+    </section>
+
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-image" role="img" aria-label="Жінка серед польових трав"></div>
+      <div class="manifesto-copy"><p class="eyebrow">Наша філософія</p><h2>Природа знає, як зберегти вашу красу</h2><p>Ми поєднуємо природні компоненти, технологічні формули та 25 років досвіду, щоб догляд був не обов’язком, а моментом внутрішньої гармонії.</p><a class="text-link" href="#">Відкрити світ Irene Bukur <span>→</span></a></div>
+    </section>
+
+    <section class="section products container" id="bestsellers">
+      <div class="section-heading row-heading"><div><p class="eyebrow">Вибір наших клієнтів</p><h2>Хіти продажу</h2></div><div class="slider-buttons"><button data-products-prev aria-label="Попередні товари">←</button><button data-products-next aria-label="Наступні товари">→</button></div></div>
+      <div class="product-track">
+        <article class="product-card"><div class="product-image"><span>Хіт</span><img src="https://irenebukur.com/image/cache/catalog/%20%D0%B4%D0%BB%D1%8F%20%D0%BB%D0%B8%D1%86%D0%B0/IMG_9220-1200x1200.jpg" alt="Крем для обличчя SPF 50"></div><p class="product-type">Обличчя</p><h3>Крем для обличчя антипігментний SPF 50</h3><div class="price"><strong>1 471 грн</strong><s>1 839 грн</s></div><button class="button add-cart">До кошика</button></article>
+        <article class="product-card"><div class="product-image"><span>New</span><img src="https://irenebukur.com/image/cache/catalog/%20%D0%B2%D0%BE%D0%BB%D0%BE%D1%81%D1%8B/Detox%20mask-1200x1200.jpg" alt="Капілярна маска для волосся"></div><p class="product-type">Волосся</p><h3>Маска для оздоровлення шкіри голови «Капілярна»</h3><div class="price"><strong>551 грн</strong><s>689 грн</s></div><button class="button add-cart">До кошика</button></article>
+        <article class="product-card"><div class="product-image"><img src="https://irenebukur.com/image/cache/catalog/exfonew/IMG_3713-1200x1200.jpg" alt="Ексфоліант-крем Чиста шкіра"></div><p class="product-type">Обличчя</p><h3>Ексфоліант-крем «Чиста шкіра»</h3><div class="price"><strong>519 грн</strong><s>649 грн</s></div><button class="button add-cart">До кошика</button></article>
+        <article class="product-card"><div class="product-image"><span>Хіт</span><img src="https://irenebukur.com/image/cache/catalog/fitomaska_efekt_mgnovenoi_krasotu_50gr/IB1-1200x1200.jpg" alt="Фіто-маска Миттєва краса"></div><p class="product-type">Обличчя</p><h3>Фіто-маска «Миттєва краса» WOW Effect</h3><div class="price"><strong>631 грн</strong><s>789 грн</s></div><button class="button add-cart">До кошика</button></article>
+      </div>
+    </section>
+
+    <section class="care" id="care"><div class="care-copy"><p class="eyebrow">Персональний підхід</p><h2>Догляд, що розуміє потреби твоєї шкіри</h2><p>Відповідайте на кілька запитань — і ми допоможемо скласти ваш індивідуальний ритуал краси.</p><a class="button" href="https://forms.google.com" target="_blank" rel="noopener">Пройти тест</a></div><div class="care-grid"><div class="care-img one"><span>Зволоження та живлення</span></div><div class="care-img two"><span>Глибоке очищення</span></div><div class="care-img three"><span>Антивіковий догляд</span></div><div class="care-img four"><span>Відновлення та сяйво</span></div></div></section>
+
+    <section class="section trust container"><div class="section-heading centered"><p class="eyebrow">Справжні історії</p><h2>Нам довіряють</h2><p>Люди, які щодня обирають українську косметику Irene Bukur.</p></div><div class="trust-track"><article><div class="portrait p1"></div><h3>Маша Єфросиніна</h3><p>телеведуча</p></article><article><div class="portrait p2"></div><h3>Катя Осадча</h3><p>телеведуча</p></article><article><div class="portrait p3"></div><h3>Світлана Тарабарова</h3><p>співачка</p></article><article><div class="portrait p4"></div><h3>Анна Різатдінова</h3><p>спортсменка</p></article></div></section>
+
+    <section class="gift"><div class="gift-copy"><p class="eyebrow">Тільки для нових клієнтів</p><h2>Отримай <em>−20%</em><br>на перше замовлення</h2><p>Залиште email та отримайте промокод разом із добіркою порад від наших експертів.</p><form class="subscribe"><label class="sr-only" for="email">Ваш email</label><input id="email" type="email" placeholder="Ваш email" required><button class="button">Отримати знижку</button></form><small>Натискаючи кнопку, ви погоджуєтесь з політикою конфіденційності.</small></div><div class="gift-image" role="img" aria-label="Подарункові набори Irene Bukur"></div></section>
+
+    <section class="section journal container" id="journal"><div class="section-heading row-heading"><div><p class="eyebrow">Журнал</p><h2>Краса, якою діляться</h2></div><a class="text-link" href="https://irenebukur.com/blog">Усі статті <span>→</span></a></div><div class="article-grid"><article><div class="article-img a1"></div><p class="product-type">Догляд за обличчям</p><h3>Як відновити шкіру після літа: 5 кроків</h3><a href="#">Читати статтю →</a></article><article><div class="article-img a2"></div><p class="product-type">Експертна порада</p><h3>Що таке пептиди та навіщо вони вашій шкірі</h3><a href="#">Читати статтю →</a></article><article><div class="article-img a3"></div><p class="product-type">Ритуали</p><h3>Ранковий догляд, який займає лише 7 хвилин</h3><a href="#">Читати статтю →</a></article><article><div class="article-img a4"></div><p class="product-type">Волосся</p><h3>Як повернути волоссю силу, густоту та блиск</h3><a href="#">Читати статтю →</a></article></div></section>
+  </main>
+
+  <footer><div class="container footer-grid"><div><a class="logo footer-logo" href="#"><span>IRENE</span><span>BUKUR</span></a><p>Українська авторська косметика.<br>Краса у гармонії з природою.</p></div><div><h3>Каталог</h3><a href="#">Обличчя</a><a href="#">Волосся</a><a href="#">Тіло</a><a href="#">Набори</a></div><div><h3>Допомога</h3><a href="#">Доставка й оплата</a><a href="#">Обмін і повернення</a><a href="#">Контакти</a><a href="#">Програма лояльності</a></div><div><h3>Будьмо на зв’язку</h3><a href="tel:0800338215">0 800 338 215</a><a href="mailto:info@irenebukur.com">info@irenebukur.com</a><p>Щодня 10:00–19:00</p></div></div><div class="footer-bottom container"><span>© 2026 Irene Bukur</span><span>Instagram · Facebook · YouTube</span></div></footer>
+  <div class="toast" role="status" aria-live="polite">Товар додано до кошика</div>
+  <script src="app.js"></script>
+</body>
+</html>
